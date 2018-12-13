@@ -44,5 +44,5 @@ Note, you probably will want to do all of the following for `poppy` (if making a
     1. Readthedocs should automatically build the latest docs from the push to GitHub. But verify this has taken place, and if necessary kick off a manual build. 
 9. **Release the package via Astroconda**
     1. For the astroconda-contrib repository, submit a PR updating the poppy, webbpsf, and webbpsf-data versions appropriately
-    2. See `https://github.com/astroconda/astroconda-contrib/tree/master/webbpsf` etc
+    2. See https://github.com/astroconda/astroconda-contrib/tree/master/poppy, https://github.com/astroconda/astroconda-contrib/tree/master/webbpsf, https://github.com/astroconda/astroconda-contrib/tree/master/webbpsf-data
     3. These very simple PRs can be done just via the Github web interface
