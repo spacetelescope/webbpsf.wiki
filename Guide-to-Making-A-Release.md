@@ -23,7 +23,7 @@ This can probably be streamlined and automated...
     2. pip install \<name of dist file\>
     3. python
     4. \>\>\> import poppy
-    5. \>\>\> poppy.__path__, poppy.__version__    # check these are as desired
+    5. \>\>\> poppy.\_\_path\_\_, poppy.\_\_version\_\_    # check these are as desired
     6. \>\>\> poppy.test()    # checks functionality of the installed package
     7. cd ..
 6. Tag the release in git:
