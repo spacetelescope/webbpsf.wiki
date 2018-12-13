@@ -20,7 +20,7 @@ This can probably be streamlined and automated...
     1. This makes the ‘sdist’ zip file that will be uploaded to PyPI
 5. Test installing from that file and make sure it works
     1. cd dist
-    2. pip install <name of dist file>
+    2. pip install \<name of dist file\>
     3. python
     4. >>> import poppy
     5. >>> poppy.__path__, poppy.__version__    # check these are as desired
