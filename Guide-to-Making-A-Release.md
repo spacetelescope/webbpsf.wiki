@@ -5,8 +5,8 @@ This can probably be streamlined and automated...
 
 1. Pre-release checklist. Ensure the release notes have what you want in them, ensure all the issues you want closed are closed, all the relevant PRs are merged, check all the tests pass, etc. 
     1. If updating the webbpsf data files, do that using the scripts in webbpsf/dev_utils/master_data_release.sh. 
-    2. Unzip the resulting zip file someplace. Manually set $WEBBPSF_DATA_PATH to that. Test that stuff works. 
-    3. Update webbpsf/__init__.py to set DATA_VERSION_MIN to that version. 
+    2. Unzip the resulting zip file someplace. Manually set $WEBBPSF\_DATA_PATH to that. Test that stuff works. 
+    3. Update webbpsf/\_\_init\_\_.py to set DATA\_VERSION\_MIN to that version. 
 2. Optional: Create release branch and get ready to release, following http://nvie.com/posts/a-successful-git-branching-model/
     1. Dec 2018 update: I think this is an outdated idea and not necessary right now? We haven’t so far been keeping persistent open branches for each version. 
 3. Do the following:
