@@ -27,14 +27,18 @@ This can probably be streamlined and automated...
     6. \>\>\> poppy.test()    # checks functionality of the installed package
     7. cd ..
 6. Tag the release in git:
-    1. git commit -m “Release 1.2.3"
-    2. git tag -a “v1.2.3"
-    3. git push
-    4. git push —tags
+    1. `git commit -m “Release 1.2.3"`
+    2. `git tag -a “v1.2.3"`
+    3. `git push`
+    4. `git push —tags`
     5. Add a release via the Github web interface. See https://help.github.com/articles/creating-releases/
 7. Update PyPI
-    1. python setup.py sdist upload
-    2. You may need to 'python setup.py register' if you are not already logged into PYPI on that computer.
+    1. You need to have accounts on both PyPI and TestPyPI. Register there if you haven't already. An owner (admin) of webbpsf and poppy will need to add you to the list of maintainers there. 
+    2. Ensure you have twine installed and set up. See https://pypi.org/project/twine/
+    3. Upload a test file to TestPYPI:   `twine upload --repository-url https://test.pypi.org/legacy/ dist/*`
+    4. Look at test.pypi.org and verify things seem ok. 
+    5. Assuming they are, `twine upload dist/*`
+
 8. Readthedocs should automatically build the latest docs from the push to GitHub. But verify this has taken place, and if necessary kick off a manual build. 
 9. For the astroconda-contrib repository, submit a PR updating the poppy, webbpsf, and webbpsf-data versions appropriately
     1. https://github.com/astroconda/astroconda-contrib/tree/master/webbpsf etc
