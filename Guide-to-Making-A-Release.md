@@ -29,10 +29,10 @@ Note, you probably will want to do all of the following for `poppy` (if making a
     7. `>>> quit`
     8. `cd ..`
 6. Tag the release in git and **Release on Github**:
-    1. `git commit -m “Release 1.2.3"`
-    2. `git tag -a “v1.2.3" -m "Release 1.2.3"`
+    1. `git commit -m “Release 1.2.3"`    # If you already committed the update of version number above, this may be a null commit. 
+    2. `git tag -a “v1.2.3" -m "Release 1.2.3"`   # This creates a tag. 
     3. `git push upstream master`
-    4. `git push upstream v1.2.3`
+    4. `git push upstream v1.2.3`   # This pushes that one tag upstream 
     5. Add a release via the Github web interface. See https://help.github.com/articles/creating-releases/
 7. **Release the package on PyPI.**
     1. You need to have accounts on both PyPI and TestPyPI. Register there if you haven't already. An owner (admin) of webbpsf and poppy will need to add you to the list of maintainers there. 
@@ -46,3 +46,7 @@ Note, you probably will want to do all of the following for `poppy` (if making a
     1. For the astroconda-contrib repository, submit a PR updating the poppy, webbpsf, and webbpsf-data versions appropriately
     2. See https://github.com/astroconda/astroconda-contrib/tree/master/poppy, https://github.com/astroconda/astroconda-contrib/tree/master/webbpsf, https://github.com/astroconda/astroconda-contrib/tree/master/webbpsf-data
     3. These very simple PRs can be done just via the Github web interface
+10. Now you're done with the release, but not quite done. Time to get back into development mode. 
+    1. Undo the installation of the sdist and get back to develop mode: `python setup.py develop`
+    2. Edit `setup.py` and set the version number back to development mode for a higher-numbered release, e.g. `"1.2.4dev"`
+    3. Commit that edit. _Now_ you might be done. 
