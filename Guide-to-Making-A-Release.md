@@ -50,3 +50,5 @@ Note, you probably will want to do all of the following for `poppy` (if making a
     1. Undo the installation of the sdist and get back to develop mode: `python setup.py develop`
     2. Edit `setup.py` and set the version number back to development mode for a higher-numbered release, e.g. `"1.2.4dev"`
     3. Commit that edit. _Now_ you might be done. 
+
+Send a triumphant email to webbpsf-users@maillist.stsci.edu!  Brief is good - mention the highlights and link to the online doc release notes. 
