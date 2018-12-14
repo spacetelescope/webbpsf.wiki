@@ -4,10 +4,15 @@ This can probably be streamlined and automated...
 
 Note, you probably will want to do all of the following for `poppy` (if making a poppy release), then after that's done, do all of the following for `webbpsf`.
 
-1. Pre-release checklist. Ensure the release notes have what you want in them, ensure all the issues you want closed are closed, all the relevant PRs are merged, check all the tests pass, etc. 
-    1. If updating the webbpsf data files, do that using the scripts in `webbpsf/dev_utils/master_data_release.sh`. 
-    2. Unzip the resulting zip file someplace. Manually set `$WEBBPSF_DATA_PATH` to that. Test that stuff works. 
-    3. Update `webbpsf/__init__.py` to set `DATA_VERSION_MIN` to that version. 
+1. Pre-release checklist. 
+    1. Ensure the release notes have what you want in them, 
+    2. ensure all the issues you want closed are closed, and all the relevant PRs are merged, 
+    3. Update the data files, if necessary. 
+       1. If updating the webbpsf data files, do that using the scripts in `webbpsf/dev_utils/master_data_release.sh`. 
+       2. Unzip the resulting zip file someplace. Manually set `$WEBBPSF_DATA_PATH` to that. Test that stuff works. 
+       3. Update `webbpsf/__init__.py` to set `DATA_VERSION_MIN` to that version. 
+    4. check all the tests pass, 
+    5. And check the 'latest' docs on Readthedocs build successfully and have what you want. 
 2. Optional: Create release branch and get ready to release, following http://nvie.com/posts/a-successful-git-branching-model/
     1. Dec 2018 update: I think this is an outdated idea and not necessary right now? We haven’t so far been keeping persistent open branches for each version. 
 3. Do the following:
