@@ -18,9 +18,9 @@ Note, you probably will want to do all of the following for `poppy` (if making a
 3. Do the following:
     1. `git pull upstream`   # ensure you have latest master!
     2. Update version numbers
-        1. in `setup.py`
-        2. for webbpsf, in the data file download URLs in `docs/installation.rst`
-        3. PROBABLY UPDATE WEBBPSF’s `setup.py` TO DEPEND ON LATEST POPPY RELEASE TOO
+        1. `git tag -a “v1.2.3" -m "Release 1.2.3"`   # This creates a local tag. Do not push it yet.
+        2. For webbpsf, in the data file download URLs in `docs/installation.rst`
+        3. PROBABLY UPDATE WEBBPSF’s setup.cfg TO DEPEND ON LATEST POPPY RELEASE TOO
     3. Run `python setup.py clean`
 4. Run `python setup.py sdist`
     1. This makes the ‘sdist’ zip file that will be uploaded to PyPI in a later step.
@@ -35,10 +35,9 @@ Note, you probably will want to do all of the following for `poppy` (if making a
     8. `cd ..`
 6. Tag the release in git and **Release on Github**:
     1. `git commit -m “Release 1.2.3"`    # If you already committed the update of version number above, this may be a null commit. 
-    2. `git tag -a “v1.2.3" -m "Release 1.2.3"`   # This creates a tag. 
-    3. `git push upstream master`
-    4. `git push upstream v1.2.3`   # This pushes that one tag upstream 
-    5. Add a release via the Github web interface. See https://help.github.com/articles/creating-releases/
+    2. `git push upstream master`
+    3. `git push upstream v1.2.3`   # This pushes that one tag upstream 
+    4. Add a release via the Github web interface. See https://help.github.com/articles/creating-releases/
 7. **Release the package on PyPI.**
     1. You need to have accounts on both PyPI and TestPyPI. Register there if you haven't already. An owner (admin) of webbpsf and poppy will need to add you to the list of maintainers there. 
     2. Ensure you have twine installed and set up. See https://pypi.org/project/twine/
