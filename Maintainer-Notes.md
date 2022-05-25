@@ -13,7 +13,7 @@ Written by Shannon Osborne, 05/25/2022
 
 
 ### Dependabot
-* Dependabot is a tool that updates the package versions in the requirements.txt file
+* Dependabot is a tool that updates the package versions in the `requirements.txt` file
 * It is defined in the `.github/dependabot.yml` file in the repository
 * It is currently set up to run automatically at the beginning of every month. It will check the packages in the `requirements.txt` file, check if there are newer versions of the packages than is defined in the file, and then opens PRs to update that `requirements.txt` file with the newer package versions.
 * How to handle the updates:
