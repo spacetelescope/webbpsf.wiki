@@ -4,7 +4,7 @@ Written by Shannon Osborne, 05/25/2022
 ***
 
 
-### Continuous Integration:
+### Continuous Integration
 * We use Tox and GitHub Actions
     * The testing options are defined in the tox.ini file
     * And then the tests are applied in the .github/workflows/ci_workflows.yml under the “matrix” keyword. In each build of the matrix, a python version is defined under “python” and the tox test is defined under “toxenv”.
@@ -12,7 +12,7 @@ Written by Shannon Osborne, 05/25/2022
 * We normally maintain only 3 Python versions, so as you add new ones, stop using oldest one and shift all the tests up by one version
 
 
-### Dependabot:
+### Dependabot
 * Dependabot is a tool that updates the package versions in the requirements.txt file
 * It is defined in the .github/dependabot.yml file in the repository
 * It is currently set up to run automatically at the beginning of every month. It will check the packages in the requirements.txt file, check if there are newer versions of the packages than is defined in the file, and then opens PRs to update that requirements.txt file with the newer package versions.
@@ -22,14 +22,14 @@ Written by Shannon Osborne, 05/25/2022
         * As you merge these PRs, rebase the subsequent dependabot PRs to include the previous changes and confirm that all the requirement changes work together and still pass the tests. Rebase the PRs by commenting “@dependabot rebase” in the PR.
 
 
-### ReadTheDocs:
+### ReadTheDocs
 * The requirements file for RTD is docs/requirements.txt
 * To access the back end of readthedocs, make an account at [readthedocs.org](http://readthedocs.org/)
 * You can import the main project, or your fork for testing
 * After choosing a project, under the Builds tab you can run builds of the branches to check how they render
 
 
-### Releasing the Code:
+### Releasing the Code
 * WebbPSF and Poppy are currently released on PyPI and Astroconda
     * The PyPI release has been automated using the .github/workflows/publish-to-pypi.yml GitHub Actions file
     * The Astroconda release is not automated and the procedure is detailed below. However, Astroconda may be going away soon, and I am not sure if it will be replaced with anything. This is something to pay attention to, especially since WebbPSF current reccomends installing with Astroconda since you can download the data and code together.
